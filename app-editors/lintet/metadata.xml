@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>sawrduan@gmail.com</email>
+		<name>Tetra</name>
+	</maintainer>
+	<longdescription lang="en">
+		Lintet executable fetched from Catbox.
+	</longdescription>
+</pkgmetadata>
